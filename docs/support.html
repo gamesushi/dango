@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>サポート | だんご家族</title>
+  <style>
+    :root { --bg:#fdf8f0; --card:#fffdf8; --border:#8f6250; --ink:#523328; --muted:#7f5c4e; --pink:#f4a9bc; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Hiragino Maru Gothic ProN","Yuanti SC",-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; padding:24px 16px 48px; }
+    .wrap { max-width:760px; margin:0 auto; background:var(--card); border:3px solid var(--border); border-radius:24px; padding:28px 24px; box-shadow:0 5px 0 #d8b5a0; }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:20px; border-bottom:2px dashed #dec0ae; padding-bottom:14px; }
+    h1 { font-size:24px; color:#c85c79; }
+    .tabs { display:flex; gap:6px; }
+    .tab { padding:6px 12px; border-radius:999px; border:2px solid var(--border); background:#fdf3e7; color:var(--ink); font-weight:700; font-size:13px; cursor:pointer; }
+    .tab.active { background:var(--pink); color:#4a232d; border-color:#8e5563; }
+    h2 { font-size:17px; margin:20px 0 8px; color:#7b4a3c; }
+    p, li { font-size:14.5px; color:var(--ink); }
+    ul { padding-left:20px; margin:6px 0 10px; }
+    a { color:#c85c79; }
+    .contact-box { margin-top:16px; padding:14px 16px; border-radius:16px; background:#fdf3e7; border:2px solid #dec0ae; }
+    .lang { display:none; }
+    .lang.active { display:block; }
+    .meta { margin-top:24px; padding-top:14px; border-top:1.5px dashed #dec0ae; font-size:13px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <h1>だんご家族 · Support</h1>
+      <div class="tabs">
+        <button class="tab active" onclick="setLang('ja', this)">日本語</button>
+        <button class="tab" onclick="setLang('zh', this)">中文</button>
+        <button class="tab" onclick="setLang('en', this)">English</button>
+      </div>
+    </div>
+
+    <section id="lang-ja" class="lang active">
+      <p>「だんご家族」をご利用いただきありがとうございます！遊び方や不具合のご報告など、お気軽にお問い合わせください。</p>
+      <h2>よくある質問（FAQ）</h2>
+      <ul>
+        <li><strong>Q. どうやって遊ぶのですか？</strong><br />左右にスライドして狙いを決め、指を離すと団子が落ちます。同じ団子どうしがくっつくと、より大きな和菓子団子にシンカします。</li>
+        <li><strong>Q. 「ゆらす」「三色だんご」「たべる」の使い方は？</strong><br />合体してエネルギー（★）が貯まると「三色だんご（万能合体）」や「たべる（1個消去）」が使えます。動画広告を見ることでエネルギー回復や再度の「ゆらす」も可能です。</li>
+        <li><strong>Q. 言語を変更したいです</strong><br />タイトル画面右上の言語ボタンから「日本語 / 中文 / English」をいつでも切り替えられます。</li>
+      </ul>
+      <div class="contact-box">
+        <strong>お問い合わせ先（GameSushi KK）</strong><br />
+        メール：<a href="mailto:hebeihang@gmail.com">hebeihang@gmail.com</a><br />
+        プライバシーポリシー：<a href="./privacy.html">こちら</a>
+      </div>
+    </section>
+
+    <section id="lang-zh" class="lang">
+      <p>感谢游玩《だんご家族》（团子家族）！如果您遇到任何问题或有改进建议，欢迎随时联系我们。</p>
+      <h2>常见问题（FAQ）</h2>
+      <ul>
+        <li><strong>Q. 游戏怎么玩？</strong><br />左右滑动瞄准位置，松手放下团子；两颗相同团子碰在一起就会进化合成更大的和菓子团子。</li>
+        <li><strong>Q. 道具和能量怎么获得？</strong><br />合成团子会自动充能（★），满 1 点即可使用「三色团（百搭合成）」或「吃掉（消除 1 颗）」；也可点击能量条观看激励视频补充能量。</li>
+        <li><strong>Q. 如何切换语言？</strong><br />在开始界面右上角点击语言按钮，即可随时在「日本語 / 中文 / English」之间切换。</li>
+      </ul>
+      <div class="contact-box">
+        <strong>联系我们（GameSushi KK）</strong><br />
+        邮箱：<a href="mailto:hebeihang@gmail.com">hebeihang@gmail.com</a><br />
+        隐私政策：<a href="./privacy.html">点击查看</a>
+      </div>
+    </section>
+
+    <section id="lang-en" class="lang">
+      <p>Thank you for playing <strong>Dango Family (だんご家族)</strong>! Feel free to reach out with feedback or support questions.</p>
+      <h2>FAQ</h2>
+      <ul>
+        <li><strong>Q. How do I play?</strong><br />Slide left/right to aim and release to drop a mochi dango. Matching dango merge and evolve into bigger Japanese treats!</li>
+        <li><strong>Q. How do tools & energy work?</strong><br />Merging charges your star energy (★) to use Tri-Color Wildcard or Eat. You can also watch an optional rewarded video to refill energy or shake the box again.</li>
+        <li><strong>Q. How do I change the language?</strong><br />Tap the language button in the top-right corner of the title screen to switch between Japanese, Chinese, and English.</li>
+      </ul>
+      <div class="contact-box">
+        <strong>Contact (GameSushi KK)</strong><br />
+        Email: <a href="mailto:hebeihang@gmail.com">hebeihang@gmail.com</a><br />
+        Privacy Policy: <a href="./privacy.html">View here</a>
+      </div>
+    </section>
+
+    <div class="meta">
+      <span>© 2026 GameSushi KK</span>
+      <span>Version 1.0</span>
+    </div>
+  </main>
+  <script>
+    function setLang(code, btn) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+      document.getElementById('lang-' + code).classList.add('active');
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
